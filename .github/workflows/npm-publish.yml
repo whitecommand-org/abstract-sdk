@@ -1,6 +1,6 @@
 name: npm-publish
 
-# Publish abstract-sdk to npm when a version tag is pushed.
+# Publish @whitecommand-org/abstract-sdk to npm when a version tag is pushed.
 on:
   push:
     tags:

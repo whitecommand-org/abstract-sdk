@@ -1,7 +1,28 @@
 {
-  "name": "abstract-sdk",
+  "name": "@whitecommand-org/abstract-sdk",
+  "version": "0.0.0",
+  "description": "One portable TypeScript interface over all coding-agent SDKs — Claude Code, OpenAI Codex, GitHub Copilot and more.",
   "module": "index.ts",
   "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whitecommand-org/abstract-sdk.git"
+  },
+  "files": [
+    "index.ts",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },
